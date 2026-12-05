@@ -50,7 +50,7 @@
     `;
 
     if (isIOS) {
-      text.innerHTML = '📲 <strong>Install App:</strong> Tap the <strong>Share</strong> button below, then select <strong>Add to Home Screen</strong>.';
+      text.innerHTML = '📲 <strong>Install App:</strong> Tap the ' + iosShareIcon + ' <strong>Share</strong> button below, then select <strong>Add to Home Screen</strong>.';
       tip.style.display = 'flex';
     } else if (isAndroid) {
       text.innerHTML = '📲 <strong>Install App:</strong> Tap the <strong>⋮ menu</strong> at the top right, then select <strong>Add to Home screen</strong>.';
