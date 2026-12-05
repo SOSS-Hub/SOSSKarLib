@@ -1,6 +1,6 @@
 {
   "name": "SOSS Karaoke Library",
-  "short_name": "SOSS KL",
+  "short_name": "SOSS Karaoke",
   "icons": [
     { "src": "android192-icon.png", "sizes": "192x192", "type": "image/png" },
     { "src": "android512-icon.png", "sizes": "512x512", "type": "image/png" }
